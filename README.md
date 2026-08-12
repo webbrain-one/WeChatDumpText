@@ -48,12 +48,12 @@ python main.py --db 导出文件夹路径/User/wxid_xxx/Msg/Multi/MSG.db --outpu
 
 **导出群聊消息：**
 ```bash
-python main.py --db ../weixin-alice/User/wxid_xxx/Msg/Multi/MSG.db --output alice_group_chat.txt --group --self-id wxid_xxx
+python main.py --db ./weixin-alice/User/wxid_xxx/Msg/Multi/MSG.db --output alice_group_chat.txt --group --self-id wxid_xxx
 ```
 
 **导出私聊消息：**
 ```bash
-python main.py --db ../weixin-alice/User/wxid_xxx/Msg/Multi/MSG.db --output alice_private_chat.txt --self-id wxid_xxx
+python main.py --db ./weixin-alice/User/wxid_xxx/Msg/Multi/MSG.db --output alice_private_chat.txt --self-id wxid_xxx
 ```
 
 > **注意：** 请将上述命令中的`wxid_xxx`替换为实际的微信ID，可以在导出文件夹的User目录下找到。
